@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About the Author - ENGENE World</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #EAD8D9;
+    }
+
+    .navbar {
+      background-color:#312822;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+    }
+
+    .navbar img {
+      height: 90px;
+    }
+
+    .navbar-links {
+      text-align: right;
+    }
+
+    .navbar a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      background-color: #EAD8D9;
+      color: #312822;
+    }
+      
+    .about-hero {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+
+    .about-hero h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 60px;
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      background: #312822;
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+
+    .about-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .about-content img {
+      width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      height: 280px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-content img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+
+    .about-text {
+      flex: 1;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #000000;
+      font-family: 'Poppins', 'Courier New', Courier, monospace;
+      background: #ffffff;
+      display:inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+    .about-content.reverse{
+        flex-direction: row-reverse;
+    }
+
+    .chat-section {
+      display: flex;
+      justify-content: center;
+      margin: -350px 0;
+    }
+
+    .chat-container {
+      position: relative;
+      width: 1200px;
+    }
+
+    .chat-container img {
+      width: 100%;
+      display: block;
+    }
+
+    .chat-text {
+      position: absolute;
+      color: #333;
+      font-family: 'Courier New', monospace;
+      font-size: 18px;
+      font-weight: 500;
+      max-width: 70%;
+    }
+
+    .chat-text.top {
+      top: 30%;
+      left: 34%;
+      font-size: 40px;
+      font-family: 'Courier New', monospace;
+    }
+
+    .chat-text.bottom {
+      top: 49%;
+      left: 33%;
+      font-size: 40px;
+      font-family: 'Courier New', monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <img src="https://i.postimg.cc/02S04cP9/2-removebg-preview.png" alt="Enhypen Logo">
+    <div class="navbar-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="members.html">Members</a>
+      <a href="concerts.html">Concerts</a>
+      <a href="lookbook.html">Lookbook</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="about-hero">
+      <h2>About Brie</h2>
+    </section>
+
+    <div class="about-content">
+      <img src="https://i.postimg.cc/1RL8bBY5/Untitled-650-x-355-px-2.png" alt="Author Photo">
+      <div class="about-text">
+        <p>Hello! 👋 I’m Brie, the creator of ENGENE World.  
+        I’ve been a proud ENGENE since 2023 and I wanted to make this magazine as a way to share my passion for ENHYPEN.    
+        This magazine is my digital diary and a love letter to the group that inspires me every day.</p>
+      </div>
+    </div>
+
+    <div class="about-content reverse">
+      <img src="https://i.postimg.cc/DysybbdC/Untitled-design-2-removebg-preview.png" alt="Hobby Photo">
+      <div class="about-text">
+        <p>Besides following ENHYPEN, I also enjoy crocheting, building or collecting legos. I also have 2 dogs that I love the most. I also love the color pink. 
+        This is a part of my daily life that inspires my creativity and helps me connect with other fans.</p>
+      </div>
+    </div>
+
+    <div class="chat-section">
+      <div class="chat-container">
+        <img src="https://i.postimg.cc/SssxXTD8/4-removebg-preview.png" alt="Chat Bubble">
+        <p class="chat-text top">Who is your bias<br> in Enhypen?</p>
+        <p class="chat-text bottom">My one and only <br>Park Sunghoon !</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+

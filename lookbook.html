@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lookbook - ENGENE World</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #9d6d6f;
+    }
+
+    .navbar {
+      background-color:#312822;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+    }
+    .navbar img {
+      height: 90px;
+    }
+    .navbar-links a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-size: 20px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .navbar-links a:hover {
+      background-color: #9d6d6f;
+      color: #312822;
+    }
+
+    .lookbook-hero {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+    .lookbook-hero h2 {
+      font-size: 50px;
+      color: #ffffff;
+      background: #312822;
+      padding: 12px 30px;
+      border-radius: 8px;
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .member-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto 40px;
+      padding: 20px;
+    }
+    .member-grid .member-card:nth-child(4) {
+      grid-column: 1 / span 4;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .member-card {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .member-card img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .member-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .divider {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .divider h3 {
+      font-size: 36px;
+      color: #312822;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border-top: 3px solid #312822;
+      display: inline-block;
+      padding-top: 10px;
+    }
+
+    .fashion-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 15px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .fashion-card {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .fashion-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .fashion-card:hover img {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <img src="https://i.postimg.cc/02S04cP9/2-removebg-preview.png" alt="Enhypen Logo">
+    <div class="navbar-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="members.html">Members</a>
+      <a href="concerts.html">Concerts</a>
+      <a href="lookbook.html">Lookbook</a>
+    </div>
+  </div>
+
+  <section class="lookbook-hero">
+    <h2>Lookbook</h2>
+  </section>
+
+  <div class="member-grid">
+    <div class="member-card"><img src="https://i.pinimg.com/1200x/52/9e/e6/529ee65ea43011203ed052321d5ee89c.jpg" alt="heeseung"></div>
+    <div class="member-card"><img src="https://i.pinimg.com/736x/dc/70/89/dc70899e5c79c401f6fa3a64b971ff81.jpg" alt="jungwon"></div>
+    <div class="member-card"><img src="https://i.pinimg.com/736x/56/f3/45/56f34522c7f03d740bd2d4a21a103582.jpg" alt="jay"></div>
+    <div class="member-card">
+      <img src="https://i.pinimg.com/736x/6f/74/5f/6f745fd5032c6745fbcd0678a6b44976.jpg" alt="niki">
+      <img src="https://i.pinimg.com/736x/1f/84/fb/1f84fb112a00eeefa81acf68d976f39f.jpg" alt="sunoo">
+      <img src="https://i.pinimg.com/736x/e5/be/06/e5be067b700076aa5ea283d167ac9fd4.jpg" alt="sunghoon">
+      <img src="https://i.pinimg.com/736x/eb/39/e6/eb39e68bcd37c5311d1ba4ae2f22499b.jpg" alt="jake">
+    </div>
+  </div>
+
+  <div class="divider">
+    <h3>Fashion Gallery</h3>
+  </div>
+
+  <div class="fashion-grid">
+    <div class="fashion-card"><img src="https://i.pinimg.com/736x/9e/d1/9b/9ed19b5156ffffd9afe16c4d25d9a4ef.jpg" alt="Fashion 1"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/1200x/70/db/84/70db846d4be14b0a2764fb8aa901828f.jpg" alt="Fashion 2"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/1200x/0f/20/08/0f2008cb71c1e4a6ba73634982336800.jpg" alt="Fashion 3"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/736x/f9/28/37/f92837c33cd6e43b028307b6e0ec5c2c.jpg" alt="Fashion 4"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/736x/1b/68/b0/1b68b0c13cbddfc9ef9ba5b84ad62024.jpg" alt="Fashion 5"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/1200x/de/f5/d5/def5d5f076f4267179b9d92defb8580e.jpg" alt="Fashion 6"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/736x/76/ba/79/76ba790237654ee3657aee9be419c57a.jpg" alt="Fashion 7"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/1200x/13/b9/14/13b914fc584fba929e4beedb09493979.jpg" alt="Fashion 8"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/1200x/c6/1d/30/c61d303fc56509333ef008188777b9ad.jpg" alt="Fashion 9"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/1200x/43/90/8b/43908ba732fa2728ded6f0c86cb040cd.jpg" alt="Fashion 10"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/736x/5f/04/6a/5f046a5ac63d5e2cb36e4d1a76848ad2.jpg" alt="Fashion 11"></div>
+    <div class="fashion-card"><img src="https://i.pinimg.com/1200x/63/f0/d5/63f0d56cc7547851831f659e3d570c48.jpg" alt="Fashion 12"></div>
+  </div>
+</body>
+</html>

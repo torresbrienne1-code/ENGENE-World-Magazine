@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Concerts & Performances - ENGENE World</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #bca2a3;
+    }
+
+    .navbar {
+      background-color:#3d3c3b;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+    }
+    .navbar img {
+      height: 90px;
+    }
+    .navbar-links a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-size: 20px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .navbar-links a:hover {
+      background-color: #EAD8D9;
+      color: #312822;
+    }
+
+    .concert-hero {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+    .concert-hero h2 {
+      font-size: 50px;
+      color: #ffffff;
+      background: #3d3c3b;
+      padding: 12px 30px;
+      border-radius: 8px;
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .concerts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .concert-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .concert-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .concert-card:hover img {
+      transform: scale(1.1);
+    }
+    .concert-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+
+    .concert-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      padding: 12px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="navbar">
+    <img src="https://i.postimg.cc/02S04cP9/2-removebg-preview.png" alt="Enhypen Logo">
+    <div class="navbar-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="members.html">Members</a>
+      <a href="concerts.html">Concerts</a>
+      <a href="lookbook.html">Lookbook</a>
+    </div>
+  </div>
+
+  <section class="concert-hero">
+    <h2>Concerts & Performances</h2>
+  </section>
+
+  <div class="concerts-grid">
+    <div class="concert-card">
+      <img src="https://i.pinimg.com/1200x/1f/ff/53/1fff53f8c82c0705ac1d59fdec84b7d0.jpg" alt="Debut Stage">
+      <div class="concert-caption">Debut Stage - Given Taken</div>
+    </div>
+    <div class="concert-card">
+      <img src="https://i.pinimg.com/1200x/cd/f4/4b/cdf44b4c135b7434d363adc74afd1be5.jpg" alt="Award Show">
+      <div class="concert-caption">MAMA 2021 - Drunk-Dazed</div>
+    </div>
+    <div class="concert-card">
+      <img src="https://i.pinimg.com/1200x/40/f4/aa/40f4aa3cb3f4bbe2b7347a579ef1de30.jpg" alt="World Tour">
+      <div class="concert-caption">Manifesto World Tour</div>
+    </div>
+    <div class="concert-card">
+      <img src="https://i.pinimg.com/736x/2f/86/92/2f8692befaeccb6b3013404040453a7f.jpg" alt="Walk the line">
+      <div class="concert-caption">Walk the line</div>
+    </div>
+    <div class="concert-card">
+      <img src="https://i.pinimg.com/736x/6a/3c/1c/6a3c1cef0fc2ec4c90bab136c1781e5f.jpg" alt="Encore">
+      <div class="concert-caption">Encore Stage</div>
+    </div>
+    <div class="concert-card">
+      <img src="https://i.pinimg.com/736x/08/45/a6/0845a6a36a95c6561b738ecd9784a03c.jpg" alt="Fan Meeting">
+      <div class="concert-caption">Fan Meeting Memories</div>
+    </div>
+</div>
+</body>
+</html>
